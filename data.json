@@ -1,0 +1,1029 @@
+{
+  "titulo": "Instructivo de cumplimiento 2027",
+  "fecha_inicio": "2027-01-04",
+  "meta_semanal": 80,
+  "semanas": [
+    {
+      "numero": 1,
+      "nota": "",
+      "tareas": [
+        "Inglés: verbos 1–25 en Anki; etiqueta 20 objetos de la cocina; haz el EF SET de entrada.",
+        "Redes: 3,5 h de Networking Basics; dibuja los aparatos de tu casa y cómo se conectan.",
+        "Finanzas: registra todos los gastos; anota tu ingreso y tus 5 gastos fijos.",
+        "Psicología: escribe 3 planes “si… entonces…”. Ej.: si termino la cena, entonces abro Anki.",
+        "Correr 40 min: sábado 16, domingo 24."
+      ]
+    },
+    {
+      "numero": 2,
+      "nota": "",
+      "tareas": [
+        "Inglés: verbos 26–50; 20 objetos de baño y habitación; graba “My morning” 30 s.",
+        "Redes: 3,5 h de curso; 40 conversiones de binario a decimal; tabla de potencias de 2 de memoria.",
+        "Finanzas: clasifica 14 días en Comida, Transporte, Servicios, Salud, Ocio y Otros.",
+        "Psicología: explica recuperación activa y práctica espaciada a alguien, sin notas.",
+        "Correr 44 min: sábado 18, domingo 26."
+      ]
+    },
+    {
+      "numero": 3,
+      "nota": "",
+      "tareas": [
+        "Inglés: verbos 51–75; 20 objetos de sala y ropa; graba “My commute” 45 s.",
+        "Redes: 3,5 h de curso; 40 ejercicios de /24 a /26; dibuja OSI frente a TCP/IP.",
+        "Finanzas: módulo 1 de la Superfinanciera; borrador de presupuesto en una página.",
+        "Psicología: escribe 5 preguntas “¿por qué…?” sobre redes y respóndelas.",
+        "Correr 48 min: sábado 19, domingo 29."
+      ]
+    },
+    {
+      "numero": 4,
+      "nota": "",
+      "tareas": [
+        "Inglés: verbos 76–100; 20 cosas de la calle y el transporte; graba “My job” 60 s.",
+        "Redes: 3,5 h de curso; 40 ejercicios mezclados hasta /30; explica ARP con tu casa.",
+        "Finanzas: ponle tope a 3 categorías y revísalas el miércoles.",
+        "Psicología: convierte una página de notas en un solo dibujo.",
+        "Correr 34 min: sábado 14, domingo 20. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 5,
+      "nota": "",
+      "tareas": [
+        "Inglés: verbos 101–125; 20 objetos de la oficina; graba “My day” 90 s.",
+        "Redes: 3,5 h de curso; diagrama completo del viaje de un paquete.",
+        "Finanzas: compara presupuesto y gasto real; ajusta un solo número.",
+        "Psicología: quita una fricción: audífonos, Anki y cuaderno listos la noche anterior.",
+        "Correr 48 min: sábado 19, domingo 29."
+      ]
+    },
+    {
+      "numero": 6,
+      "nota": "Pruebas el sábado 13",
+      "tareas": [
+        "Inglés: verbos 126–150; prueba “My day” 2 min y 30 verbos.",
+        "Redes: termina el curso; prueba de 20 subredes y diagrama.",
+        "Finanzas: prueba de memoria de las 3 categorías.",
+        "Psicología: explica las 6 técnicas en 5 min.",
+        "Correr 52 min: sábado 21, domingo 31. Prueba el domingo: 10 min de trote continuo."
+      ]
+    },
+    {
+      "numero": 7,
+      "nota": "",
+      "tareas": [
+        "Inglés: 25 verbos en pasado (went, did, had…); 30 términos: router, cable, port…",
+        "Redes: 2 equipos, switch y router en Packet Tracer; explica cada salto del ping.",
+        "Finanzas: lista tus deudas con saldo, cuota y tasa efectiva anual.",
+        "Leyes: resume en una frase los artículos 269A a 269D.",
+        "Correr 57 min: sábado 23, domingo 34."
+      ]
+    },
+    {
+      "numero": 8,
+      "nota": "",
+      "tareas": [
+        "Inglés: 25 verbos más; 30 términos; 10 preguntas con did; graba “Yesterday” 60 s.",
+        "Redes: 2 VLAN y un enlace troncal; dibuja por dónde viajan las etiquetas.",
+        "Finanzas: módulo de créditos; calcula el costo total de una deuda tuya.",
+        "Leyes: artículos 269E a 269J con un ejemplo cotidiano de cada uno.",
+        "Correr 40 min: sábado 16, domingo 24. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 9,
+      "nota": "",
+      "tareas": [
+        "Inglés: 25 verbos más; 30 términos; describe 3 fallas: “The user could not…”.",
+        "Redes: tercera VLAN, ruteo entre VLAN y DHCP.",
+        "Finanzas: calcula tu gasto esencial mensual y programa una transferencia el día de pago.",
+        "Leyes: Ley 1581: dato personal, dato sensible y autorización; revisa 3 avisos de privacidad.",
+        "Correr 57 min: sábado 23, domingo 34."
+      ]
+    },
+    {
+      "numero": 10,
+      "nota": "",
+      "tareas": [
+        "Inglés: 25 verbos más; 30 términos; cuenta un problema del trabajo 2 min.",
+        "Redes: 2 listas de acceso: invitados no llega a servidores; rómpela y repárala.",
+        "Finanzas: compara un crédito a 12, 24 y 36 cuotas.",
+        "Leyes: escribe 8 casos y tu carta de autorización para probar tu propia red.",
+        "Correr 62 min: sábado 25, domingo 37."
+      ]
+    },
+    {
+      "numero": 11,
+      "nota": "",
+      "tareas": [
+        "Inglés: repasa los 100 verbos mezclados; responde 5 preguntas al azar en audio.",
+        "Redes: ruta entre 2 sedes; guarda 3 copias con una falla distinta en cada una.",
+        "Finanzas: escribe tu plan “30 días sin ingreso”.",
+        "Leyes: resuelve 4 de los 8 casos sin mirar.",
+        "Correr 68 min: sábado 27, domingo 41. Prueba el domingo: 20 min continuos."
+      ]
+    },
+    {
+      "numero": 12,
+      "nota": "Semana Santa · pruebas el sábado 27",
+      "tareas": [
+        "Inglés: prueba de 3 min y 5 preguntas.",
+        "Redes: prueba de 60 min y 3 fallas en 30 min.",
+        "Finanzas: prueba de cálculo y plan de 30 días.",
+        "Leyes: prueba de 8 casos.",
+        "Correr 48 min: sábado 19, domingo 29. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 13,
+      "nota": "Semana puente",
+      "tareas": [
+        "Segundo intento de lo que quedó bajo el criterio.",
+        "Repaso acumulado, 45 min: 10 subredes, 10 verbos, 5 casos de ley.",
+        "Proyectos futuros: ficha del trimestre (ver más abajo).",
+        "Confirma o cambia las 3 metas del trimestre 2.",
+        "Un día completo sin estudiar.",
+        "Correr 68 min: sábado 27, domingo 41."
+      ]
+    },
+    {
+      "numero": 14,
+      "nota": "",
+      "tareas": [
+        "Inglés: 30 términos de Windows y servidores; lee una página de Microsoft Learn y subraya los verbos.",
+        "NOC: instala Ubuntu Server; usa ls, cd, cat, grep, ss, ip, ping, systemctl, journalctl y sudo.",
+        "Laboratorio: VirtualBox, red interna, Windows Server instalado y activado; primera instantánea.",
+        "Psicología: guarda 4 mensajes sospechosos y marca autoridad o urgencia.",
+        "Correr 74 min: sábado 30, domingo 44."
+      ]
+    },
+    {
+      "numero": 15,
+      "nota": "",
+      "tareas": [
+        "Inglés: 30 términos; 2 tickets en inglés.",
+        "NOC: 10 comandos más; explica 5 líneas de un registro del sistema.",
+        "Laboratorio: conviértelo en controlador de dominio; escribe por qué necesita DNS.",
+        "Psicología: 4 mensajes más: escasez y reciprocidad.",
+        "Correr 81 min: sábado 32, domingo 49."
+      ]
+    },
+    {
+      "numero": 16,
+      "nota": "",
+      "tareas": [
+        "Inglés: 30 términos; 2 tickets; 3 episodios de 6 Minute English.",
+        "NOC: 5 tickets con impacto, evidencia, acción y escalamiento.",
+        "Laboratorio: 3 unidades organizativas, 10 usuarios ficticios y 3 grupos.",
+        "Psicología: escribe tu lista de 6 señales de fraude.",
+        "Correr 57 min: sábado 23, domingo 34. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 17,
+      "nota": "",
+      "tareas": [
+        "Inglés: 30 términos; 2 tickets; resume una página en 5 frases.",
+        "NOC: Zabbix vigilando 2 equipos del laboratorio.",
+        "Laboratorio: DHCP y un cliente Windows 11 unido al dominio.",
+        "Psicología: sala Phishing Emails 1.",
+        "Correr 81 min: sábado 32, domingo 49."
+      ]
+    },
+    {
+      "numero": 18,
+      "nota": "",
+      "tareas": [
+        "Inglés: 30 términos; 2 tickets; repaso de los 150 términos mezclados.",
+        "NOC: alertas de disco lleno, CPU alta y equipo caído; guía de una página.",
+        "Laboratorio: carpeta compartida con permisos por grupo; termina tu guía.",
+        "Psicología: anota 3 decisiones apresuradas de la semana y qué te empujó.",
+        "Correr 89 min: sábado 36, domingo 53."
+      ]
+    },
+    {
+      "numero": 19,
+      "nota": "Pruebas el sábado 15",
+      "tareas": [
+        "Inglés: prueba de lectura y ticket.",
+        "NOC: simulacro de 45 min.",
+        "Laboratorio: dominio desde cero en 90 min.",
+        "Psicología: prueba de 10 mensajes.",
+        "Correr 97 min: sábado 39, domingo 58. Prueba el domingo: 30 min continuos."
+      ]
+    },
+    {
+      "numero": 20,
+      "nota": "",
+      "tareas": [
+        "Inglés: 5 min diarios de repetición; graba “What is an IP address?” 60 s.",
+        "SOC: 3 h de Introducción a la Ciberseguridad; hoja de vida de una página; 2 postulaciones.",
+        "GPO 1 y 2: contraseñas y bloqueo de pantalla; verifica con gpresult.",
+        "Leyes: ubica tu contrato: tipo, jornada, funciones y salario.",
+        "Correr 68 min: sábado 27, domingo 41. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 21,
+      "nota": "",
+      "tareas": [
+        "Inglés: graba “What is DNS?” 90 s.",
+        "SOC: termina la introducción; confidencialidad, integridad y disponibilidad con ejemplos de tu trabajo; 2 postulaciones.",
+        "GPO 3 y 4: bloquear USB y conectar una unidad de red.",
+        "Leyes: calcula tus horas efectivas de una semana, sin almuerzo, y compáralas con 42.",
+        "Correr 97 min: sábado 39, domingo 58."
+      ]
+    },
+    {
+      "numero": 22,
+      "nota": "",
+      "tareas": [
+        "Inglés: graba “What are VLANs?” 2 min.",
+        "SOC: sala Windows Logging for SOC; tarjetas de los eventos 4624, 4625, 4720 y 4732; 2 postulaciones.",
+        "GPO 5 y 6: auditoría de inicio de sesión y firewall.",
+        "Leyes: revisa 2 desprendibles de pago: horas extra y recargos.",
+        "Correr 105 min: sábado 42, domingo 63."
+      ]
+    },
+    {
+      "numero": 23,
+      "nota": "",
+      "tareas": [
+        "Inglés: graba “What is Active Directory?” 2:30 min.",
+        "SOC: sala Intro to Logs; clasifica 10 alertas; 2 postulaciones.",
+        "GPO: copia, borra y restaura una política; rompe la herencia y arréglala.",
+        "Leyes: tabla de contrato fijo, indefinido, por obra y prestación de servicios.",
+        "Correr 115 min: sábado 46, domingo 69."
+      ]
+    },
+    {
+      "numero": 24,
+      "nota": "",
+      "tareas": [
+        "Inglés: graba “How DNS works” 3 min con 5 palabras clave.",
+        "SOC: 40 preguntas mezcladas; corrige con el porqué; 2 postulaciones.",
+        "GPO: prepara 4 instantáneas, cada una con una política rota.",
+        "Leyes: marca los 10 puntos en una oferta de práctica.",
+        "Correr 80 min: sábado 32, domingo 48. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 25,
+      "nota": "Pruebas el sábado 26",
+      "tareas": [
+        "Inglés: prueba de explicación y escucha.",
+        "SOC: prueba de 40 preguntas y 10 alertas.",
+        "GPO: 4 tickets en 60 min.",
+        "Leyes: prueba con una oferta nueva.",
+        "Correr 115 min: sábado 46, domingo 69. Prueba el domingo: 5 km sin caminar."
+      ]
+    },
+    {
+      "numero": 26,
+      "nota": "Semana puente",
+      "tareas": [
+        "Segundo intento de lo que quedó bajo el criterio.",
+        "Repaso acumulado, 45 min: 5 subredes, 5 comandos, 5 eventos de Windows, 1 ticket en inglés.",
+        "Decisión Security+: presenta el SY0-701 en español antes del 13 de agosto solo si sacas 80 % en 2 simulacros completos y ya tienes el dinero. Si no, sigue sin certificación y apunta al SY0-801 en 2028.",
+        "Proyectos futuros: puntúa 5 ideas y archiva el resto.",
+        "Un día completo sin estudiar.",
+        "Correr 120 min: sábado 48, domingo 72."
+      ]
+    },
+    {
+      "numero": 27,
+      "nota": "",
+      "tareas": [
+        "VPN: OPNsense con 3 redes: servidores, clientes e invitados.",
+        "SIEM: instala Wazuh (o plan B) y entra al panel.",
+        "Comunicación: elige 6 conceptos y escribe una analogía para cada uno.",
+        "Inglés: 5 episodios y nota de voz 1 min.",
+        "Correr 125 min: sábado 50, domingo 75."
+      ]
+    },
+    {
+      "numero": 28,
+      "nota": "",
+      "tareas": [
+        "VPN: invitados solo a internet; prueba 6 rutas permitidas y negadas.",
+        "SIEM: conecta el servidor Windows y Ubuntu; confirma que llegan eventos.",
+        "Comunicación: graba “contraseñas y gestores” 3 min; tacha la jerga.",
+        "Inglés: 5 episodios y nota de voz.",
+        "Correr 88 min: sábado 35, domingo 53. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 29,
+      "nota": "",
+      "tareas": [
+        "VPN: túnel WireGuard con un cliente remoto simulado.",
+        "SIEM: provoca 10 inicios fallidos en tu laboratorio y encuentra la alerta.",
+        "Comunicación: explica doble factor a una persona; que te lo repita.",
+        "Inglés: 5 episodios y nota de voz.",
+        "Correr 115 min: sábado 46, domingo 69."
+      ]
+    },
+    {
+      "numero": 30,
+      "nota": "",
+      "tareas": [
+        "VPN: captura con Wireshark antes y después del túnel; compáralas.",
+        "SIEM: usuario agregado a Administradores; reporte 1.",
+        "Comunicación: recorta tu explicación a la mitad.",
+        "Inglés: 5 episodios y nota de voz.",
+        "Correr 120 min: sábado 48, domingo 72."
+      ]
+    },
+    {
+      "numero": 31,
+      "nota": "",
+      "tareas": [
+        "VPN: rompe la clave, la ruta y una regla; diagnostica las 3.",
+        "SIEM: servicio nuevo y archivo modificado; reportes 2 y 3.",
+        "Comunicación: explica phishing a 2 personas y ajusta.",
+        "Inglés: 5 episodios y nota de voz.",
+        "Correr 125 min: sábado 50, domingo 75. Prueba el domingo: 45 min continuos."
+      ]
+    },
+    {
+      "numero": 32,
+      "nota": "Pruebas el sábado 14",
+      "tareas": [
+        "VPN: prueba de 6 rutas, captura y fallas.",
+        "SIEM: 3 eventos en 60 min.",
+        "Comunicación: prueba con 3 personas.",
+        "Inglés: 3 min sobre tu laboratorio.",
+        "Correr 88 min: sábado 35, domingo 53. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 33,
+      "nota": "",
+      "tareas": [
+        "Seguridad: firma el alcance: equipos propios, fechas y qué no tocar; inventario con Nmap.",
+        "Empleo: página de portafolio con el primer informe; 5 postulaciones.",
+        "Ejecutivos: una página: decisión, riesgo, costo y petición.",
+        "Inglés: 5 episodios; 2 frases del perfil.",
+        "Correr 115 min: sábado 46, domingo 69."
+      ]
+    },
+    {
+      "numero": 34,
+      "nota": "",
+      "tareas": [
+        "Seguridad: router: actualización, clave de administrador, WPS apagado, WPA2 o WPA3 y red de invitados.",
+        "Empleo: segundo informe; 5 postulaciones; hoja de vida adaptada a 2 vacantes.",
+        "Ejecutivos: reescribe el informe 1 en 5 líneas para un gerente.",
+        "Inglés: 5 episodios; 2 frases más.",
+        "Correr 120 min: sábado 48, domingo 72."
+      ]
+    },
+    {
+      "numero": 35,
+      "nota": "",
+      "tareas": [
+        "Seguridad: Windows y Linux: actualizaciones, cuentas de administrador y servicios; ejecuta Lynis.",
+        "Empleo: tercer informe; 5 postulaciones; escribe a una persona del sector.",
+        "Ejecutivos: presentación de 3 min; recórtala a 2.",
+        "Inglés: 5 episodios; 2 frases más.",
+        "Correr 125 min: sábado 50, domingo 75."
+      ]
+    },
+    {
+      "numero": 36,
+      "nota": "",
+      "tareas": [
+        "Seguridad: ordena 5 hallazgos por impacto y probabilidad.",
+        "Empleo: cuarto informe; 5 postulaciones; cuenta respuestas.",
+        "Ejecutivos: 5 preguntas difíciles con respuesta de 20 s.",
+        "Inglés: 5 episodios; graba tu presentación.",
+        "Correr 88 min: sábado 35, domingo 53. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 37,
+      "nota": "",
+      "tareas": [
+        "Seguridad: corrige los 5 y repite la verificación.",
+        "Empleo: 5 postulaciones; dos personas revisan tu portafolio.",
+        "Ejecutivos: ensaya frente a una persona con cronómetro.",
+        "Inglés: 5 episodios; presentación sin leer.",
+        "Correr 115 min: sábado 46, domingo 69."
+      ]
+    },
+    {
+      "numero": 38,
+      "nota": "Pruebas el sábado 25",
+      "tareas": [
+        "Seguridad: informe de 2 páginas sin datos sensibles.",
+        "Empleo: 5 postulaciones; conteo final de 30.",
+        "Ejecutivos: prueba de 3 min y 3 preguntas.",
+        "Inglés: presentación de 60 s.",
+        "Correr 120 min: sábado 48, domingo 72. Prueba el domingo: 8 km suaves."
+      ]
+    },
+    {
+      "numero": 39,
+      "nota": "Semana puente",
+      "tareas": [
+        "Segundo intento de lo que quedó bajo el criterio.",
+        "Repaso acumulado, 45 min: 1 falla de red, 1 política rota, 1 alerta, 1 explicación de 90 s.",
+        "Guarda tu guía del dominio y apaga el servidor: la evaluación vence el 2 de octubre.",
+        "Proyectos futuros: puntúa 5 ideas; quedan 3 finalistas.",
+        "Un día completo sin estudiar.",
+        "Correr 125 min: sábado 50, domingo 75."
+      ]
+    },
+    {
+      "numero": 40,
+      "nota": "",
+      "tareas": [
+        "Inglés: presentación de 60 s y 5 preguntas frecuentes.",
+        "Empleo: banco de 40 preguntas; responde 10 de memoria; 3 postulaciones.",
+        "Solar: lee la etiqueta de 5 aparatos y calcula Wh por día.",
+        "Liderazgo: pregunta a 2 compañeros qué haces que ayuda y qué los frena.",
+        "Correr 88 min: sábado 35, domingo 53. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 41,
+      "nota": "",
+      "tareas": [
+        "Inglés: historias de trabajo 1 y 2, grabadas; 5 preguntas.",
+        "Empleo: 10 preguntas; caso “un usuario no tiene internet” en voz alta; 3 postulaciones.",
+        "Solar: busca las horas solares pico de tu ciudad y compara 2 meses.",
+        "Liderazgo: una retroalimentación: situación, comportamiento e impacto.",
+        "Correr 115 min: sábado 46, domingo 69."
+      ]
+    },
+    {
+      "numero": 42,
+      "nota": "",
+      "tareas": [
+        "Inglés: historias 3 y 4; 5 preguntas.",
+        "Empleo: 10 preguntas; caso “50 inicios fallidos en 5 minutos”; 3 postulaciones.",
+        "Solar: dimensiona la cámara de 2 W y explica cada número.",
+        "Liderazgo: dirige una reunión de 20 min con agenda y acuerdos.",
+        "Correr 120 min: sábado 48, domingo 72."
+      ]
+    },
+    {
+      "numero": 43,
+      "nota": "",
+      "tareas": [
+        "Inglés: historia 5; 5 preguntas técnicas.",
+        "Empleo: últimas 10 preguntas; simulacro 1; 3 postulaciones.",
+        "Solar: controlador, fusible y calibre de cable; dibuja el circuito.",
+        "Liderazgo: delega una tarea con resultado, fecha y límites.",
+        "Correr 125 min: sábado 50, domingo 75."
+      ]
+    },
+    {
+      "numero": 44,
+      "nota": "",
+      "tareas": [
+        "Inglés: simulacro de 10 min grabado; corrige 3 respuestas.",
+        "Empleo: simulacro 2; reescribe las 3 respuestas más débiles; 3 postulaciones.",
+        "Solar: arma o simula el circuito de 12 V y mide.",
+        "Liderazgo: pon en uso la mejora y mide antes y después.",
+        "Correr 88 min: sábado 35, domingo 53. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 45,
+      "nota": "Pruebas el sábado 13",
+      "tareas": [
+        "Inglés: simulacro de 20 min.",
+        "Empleo: entrevista de 45 min.",
+        "Solar: cálculo nuevo en 45 min.",
+        "Liderazgo: muestra la mejora terminada.",
+        "Correr 115 min: sábado 40, domingo 75. Prueba el domingo: 10 km."
+      ]
+    },
+    {
+      "numero": 46,
+      "nota": "",
+      "tareas": [
+        "Inglés: explica el laboratorio de dominio en 60 s con 5 palabras clave.",
+        "Incidente: reconstruye el dominio en 90 min con tu guía; 3 postulaciones.",
+        "Cámara: consigue ESP32-CAM, sensor de movimiento y adaptador; toma la primera foto.",
+        "Liderazgo: decisión 1 en el diario.",
+        "Correr 120 min: sábado 48, domingo 72."
+      ]
+    },
+    {
+      "numero": 47,
+      "nota": "",
+      "tareas": [
+        "Inglés: explica VPN y SIEM, 2 min cada uno.",
+        "Incidente: conecta Wazuh; provoca inicios fallidos, cuenta nueva y cambio de grupo; 3 postulaciones.",
+        "Cámara: foto por movimiento guardada en la tarjeta; modo dormido activo.",
+        "Liderazgo: decisión 2; di un “no” explícito a algo de baja prioridad.",
+        "Correr 125 min: sábado 50, domingo 75."
+      ]
+    },
+    {
+      "numero": 48,
+      "nota": "",
+      "tareas": [
+        "Inglés: entrega de turno en 90 s: qué pasó, qué sigue, qué vigilar.",
+        "Incidente: línea de tiempo con evidencia; 3 postulaciones.",
+        "Cámara: mide consumo dormida y activa; calcula días de batería.",
+        "Liderazgo: decisión 3; prepara una conversación difícil con hechos.",
+        "Correr 88 min: sábado 35, domingo 53. Semana de descarga."
+      ]
+    },
+    {
+      "numero": 49,
+      "nota": "",
+      "tareas": [
+        "Inglés: presentación completa de 5 min; practica 5 preguntas.",
+        "Incidente: informe de 2 páginas y resumen de 5 líneas; 3 postulaciones.",
+        "Cámara: batería, panel, fusible y caja; inicia la prueba de 7 días el sábado 11.",
+        "Liderazgo: decisión 4; revisa qué quedó de la mejora del bloque 7.",
+        "Correr 105 min: sábado 42, domingo 63."
+      ]
+    },
+    {
+      "numero": 50,
+      "nota": "Pruebas el sábado 18",
+      "tareas": [
+        "Inglés: prueba de 5 min, 5 preguntas y EF SET.",
+        "Incidente: entrega y revisión con 2 personas.",
+        "Cámara: cierre de la prueba de 7 días.",
+        "Liderazgo: decisión 5 y revisión de las 5.",
+        "Correr 115 min: sábado 46, domingo 69. Prueba el domingo: 10 km con menos esfuerzo."
+      ]
+    },
+    {
+      "numero": 51,
+      "nota": "Semana ligera",
+      "tareas": [
+        "Inglés: un episodio cuando quieras.",
+        "Incidente: publica el informe sin datos sensibles.",
+        "Cámara: anota 3 mejoras para la versión 2.",
+        "Liderazgo: agradece a 3 personas y diles en qué te ayudaron.",
+        "Correr 110 min: sábado 44, domingo 66."
+      ]
+    },
+    {
+      "numero": 52,
+      "nota": "Semana puente",
+      "tareas": [
+        "Segundo intento de lo que quedó bajo el criterio.",
+        "Escucha tu grabación de S6 y la de S50; escribe 5 diferencias.",
+        "Finanzas: suma el año en tu hoja Gastos y ajusta el presupuesto 2028.",
+        "Proyectos futuros: plan de una página del proyecto elegido.",
+        "Decide la ruta 2028: NOC, SOC o certificación. Solo una.",
+        "Correr 60 min: sábado 24, domingo 36. Semana de descarga."
+      ]
+    }
+  ],
+  "bloques": [
+    {
+      "numero": 1,
+      "nombre": "Bloque 1",
+      "desde": 1,
+      "hasta": 6,
+      "al_cerrar": "Al cerrar este bloque describes tu día en inglés, calculas subredes sin ayuda y sabes a dónde se va tu dinero.",
+      "metas": [
+        {
+          "nombre": "Inglés 1: 150 verbos y mi día",
+          "tipo": "prioritaria",
+          "objetivo": "Usar 150 verbos en presente, nombrar en inglés lo que te rodea y describir tu día 2 minutos.",
+          "cada_semana": "25 verbos en Anki, cada uno con una frase tuya; 20 objetos etiquetados en casa; un episodio de audio oído 3 veces (escuchar, repetir, recontar); una grabación el sábado.",
+          "recursos": "English Does Work del SENA, Anki y VOA Learning English.",
+          "prueba": "Graba “My day” 2 minutos sin leer. Luego usa en una frase 30 verbos sacados al azar.",
+          "criterio": "2:00 min completos, 12 verbos distintos, máximo 5 pausas de más de 3 segundos y 24 de 30 verbos.",
+          "si_no_paso": "Quédate con los 75 verbos más usados, graba 1 minuto diario en el trayecto y repite la prueba en S8."
+        },
+        {
+          "nombre": "Redes 1: el viaje de un paquete y subredes",
+          "tipo": "prioritaria",
+          "objetivo": "Explicar qué pasa al abrir una página web y calcular subredes de /24 a /30.",
+          "cada_semana": "3,5 h del curso Networking Basics (22 h en total); 10 ejercicios de subredes, 4 días por semana; un diagrama a mano.",
+          "recursos": "Networking Basics de Cisco; salas gratuitas “What Is Networking?” y “DNS in Detail” de TryHackMe.",
+          "prueba": "20 ejercicios de subredes en 20 minutos. Después dibuja de memoria el viaje del paquete: DNS, ARP, puerta de enlace, NAT, TCP, servidor y respuesta.",
+          "criterio": "17 de 20 ejercicios y los 7 elementos en orden.",
+          "si_no_paso": "Practica solo /25 a /28 con la tabla de potencias de 2, 15 min diarios, y repite en S8. Empieza Redes 2 en paralelo."
+        },
+        {
+          "nombre": "Finanzas 1: saber a dónde se va cada peso",
+          "tipo": "prioritaria",
+          "objetivo": "Registrar 6 semanas de gastos y tener un presupuesto de una página.",
+          "cada_semana": "Registra cada gasto el mismo día en tu hoja Gastos; 15 min el domingo para comparar contra el presupuesto.",
+          "recursos": "Módulo “Organización financiera, ahorro y presupuesto” de la Superfinanciera.",
+          "prueba": "Sin abrir la hoja, escribe tus 3 categorías más grandes y su monto. Luego compara.",
+          "criterio": "38 de 42 días registrados y un error máximo de 10 % por categoría.",
+          "si_no_paso": "Registra solo gastos mayores a 10.000 pesos durante 2 semanas y repite. El problema suele ser la fricción, no la disciplina."
+        },
+        {
+          "nombre": "Psicología 1: hábitos y cómo aprendo",
+          "tipo": "mantenimiento",
+          "objetivo": "Dejar armada la rutina de estudio y explicar las 6 técnicas.",
+          "cada_semana": "Una acción pequeña (abajo) y una nota de voz de 2 min en el trayecto.",
+          "recursos": "The Learning Scientists, con afiches traducidos al español.",
+          "prueba": "Explica las 6 técnicas en 5 minutos, con un ejemplo propio de cada una.",
+          "criterio": "6 de 6 con ejemplo y 20 noches de estudio cumplidas de 24.",
+          "si_no_paso": "Elige solo recuperación activa y práctica espaciada, y úsalas todo el bloque 2."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "nombre": "Bloque 2",
+      "desde": 7,
+      "hasta": 12,
+      "al_cerrar": "Al cerrar este bloque hablas de ayer en inglés, armas la red de una oficina en un simulador y sabes cuánto cuestan tus deudas.",
+      "metas": [
+        {
+          "nombre": "Inglés 2: pasado, preguntas y 120 términos de TI",
+          "tipo": "prioritaria",
+          "objetivo": "Contar qué hiciste la semana pasada en el trabajo durante 3 minutos y responder preguntas.",
+          "cada_semana": "25 verbos en pasado, 30 términos de TI, 10 preguntas con did o do, un episodio repetido 3 veces.",
+          "recursos": "English Does Work del SENA, Anki y VOA Learning English.",
+          "prueba": "3 minutos de “What I did last week at work”, sin guion, y 5 preguntas al azar respondidas en voz alta.",
+          "criterio": "3:00 min, 8 de 10 verbos en pasado correctos y 4 de 5 respuestas sin traducir primero.",
+          "si_no_paso": "Usa solo 20 verbos irregulares y una plantilla de 6 frases. Repite en el puente S13."
+        },
+        {
+          "nombre": "Redes 2: una oficina con 3 VLAN",
+          "tipo": "prioritaria",
+          "objetivo": "Construir y reparar en Packet Tracer una red con VLAN, ruteo entre VLAN, DHCP y listas de acceso.",
+          "cada_semana": "3 turnos de noche con una función nueva; el sábado reconstruyes todo desde cero sin mirar.",
+          "recursos": "Packet Tracer y cursos de Cisco; videos de Network+ de Professor Messer; el temario de CCNA 2.0 como lista de control.",
+          "prueba": "Arma la oficina desde un archivo vacío en 60 minutos. Luego encuentra 3 fallas en 30 minutos. Prepara las fallas en S11 y abre las copias al azar.",
+          "criterio": "Todo responde según lo diseñado y hallas 2 de 3 fallas explicando la causa.",
+          "si_no_paso": "Reduce a 2 VLAN y DHCP. Repite en S13 y deja las listas de acceso para el laboratorio de VPN."
+        },
+        {
+          "nombre": "Finanzas 2: deudas y fondo de emergencia",
+          "tipo": "prioritaria",
+          "objetivo": "Conocer el costo total de cada deuda y tener un ahorro automático hacia un mes de gasto esencial.",
+          "cada_semana": "Un cálculo real con tus números y 15 min de revisión el domingo.",
+          "recursos": "Módulo de características de créditos de la Superfinanciera.",
+          "prueba": "En 20 minutos calcula el costo total de un mismo crédito a 12, 24 y 36 cuotas. Después escribe qué harías si no tuvieras ingreso 30 días.",
+          "criterio": "Los 3 cálculos con error menor a 5 % y dos transferencias automáticas ya hechas al fondo.",
+          "si_no_paso": "Baja el ahorro al monto que no te duela, aunque sea 1 % del ingreso, y recalcula en S13.",
+          "notas": [
+            "Esto es educación, no asesoría financiera. Para decisiones de inversión o crédito, consulta a un profesional."
+          ]
+        },
+        {
+          "nombre": "Leyes 1: qué puedo y qué no puedo hacer en una red",
+          "tipo": "mantenimiento",
+          "objetivo": "Distinguir una prueba autorizada de un delito informático, antes de tocar el laboratorio.",
+          "cada_semana": "30 min de lectura y un ejemplo cotidiano por artículo.",
+          "recursos": "Ley 1273 de 2009 (delitos informáticos) y Ley 1581 de 2012 (datos personales) en el mismo gestor.",
+          "prueba": "8 casos escritos por ti en S10. Decide si cada uno es legal y qué artículo aplica.",
+          "criterio": "7 de 8, incluido el caso “la red del vecino no tiene clave”. Entrar sin autorización es delito aunque no haya contraseña (art. 269A).",
+          "si_no_paso": "No empieces Laboratorio 4 hasta repetir y aprobar. Los laboratorios 1 a 3 son en red aislada y siguen."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "nombre": "Bloque 3",
+      "desde": 14,
+      "hasta": 19,
+      "al_cerrar": "Al cerrar este bloque montas un dominio de Windows sin guía, atiendes un turno NOC simulado y escribes tickets en inglés.",
+      "metas": [
+        {
+          "nombre": "Inglés 3: leer documentación y escribir tickets",
+          "tipo": "prioritaria",
+          "objetivo": "Entender una página técnica en inglés y escribir un ticket claro en 10 minutos.",
+          "cada_semana": "30 términos técnicos, 2 tickets, una página técnica resumida en 5 frases, 3 episodios de audio.",
+          "recursos": "6 Minute English de la BBC y Microsoft Learn en inglés.",
+          "prueba": "Lee una página técnica nueva de unas 400 palabras y explícala en 5 frases habladas. Escribe un ticket en 10 minutos.",
+          "criterio": "4 de 5 ideas principales correctas; el ticket incluye problema, impacto, acción y siguiente paso.",
+          "si_no_paso": "Usa páginas de 200 palabras y una plantilla fija de ticket. Repite en S21."
+        },
+        {
+          "nombre": "Empleo 1: turno NOC simulado",
+          "tipo": "prioritaria",
+          "objetivo": "Vigilar equipos, detectar una caída y documentarla como analista NOC de primer nivel.",
+          "cada_semana": "10 comandos de Linux, 2 turnos de práctica y 3 a 5 tickets.",
+          "recursos": "Ubuntu Server, Zabbix y salas gratuitas de TryHackMe (1 h diaria de máquina en el navegador).",
+          "prueba": "Simulacro de 45 minutos con 5 incidentes escritos en tarjetas. Sácalos al azar, uno por uno, y escribe el ticket de cada uno.",
+          "criterio": "4 de 5 tickets con impacto, evidencia, acción y escalamiento; 15 de 20 comandos de memoria.",
+          "si_no_paso": "Repite con 3 incidentes (caída, disco lleno, sin internet) cada sábado hasta S23."
+        },
+        {
+          "nombre": "Laboratorio 1: un dominio de Active Directory",
+          "tipo": "prioritaria",
+          "objetivo": "Crear un dominio con DNS, DHCP, 3 unidades organizativas, 10 usuarios ficticios y un cliente unido.",
+          "cada_semana": "2 turnos de noche y 2 h el sábado; una instantánea antes de cada cambio; tu guía propia actualizada.",
+          "recursos": "VirtualBox, Windows Server 2025 en evaluación, Windows 11 Enterprise en evaluación y Microsoft Learn. El servidor debe activarse por internet en los primeros 10 días.",
+          "prueba": "Reconstruye el dominio desde cero en 90 minutos usando solo tu propia guía.",
+          "criterio": "El cliente inicia sesión con un usuario del dominio y abre la carpeta que le corresponde a su grupo.",
+          "si_no_paso": "Revisa primero DNS; es la causa más común. Repite en S21 sin DHCP.",
+          "notas": [
+            "Plan B con 8 GB de RAM: servidor sin escritorio y un solo cliente encendido a la vez.",
+            "Red aislada: usa red interna en VirtualBox. Así tu DHCP de práctica no afecta la red de la casa."
+          ]
+        },
+        {
+          "nombre": "Psicología 2: ingeniería social y sesgos",
+          "tipo": "mantenimiento",
+          "objetivo": "Reconocer el truco psicológico detrás de un fraude y tus propios sesgos al decidir.",
+          "cada_semana": "30 min con mensajes reales que hayas recibido, sin abrir enlaces.",
+          "recursos": "Salas Phishing Emails 1 y 2 de TryHackMe.",
+          "prueba": "10 mensajes mezclados, reales y falsos. Marca el principio usado (autoridad, urgencia, escasez, reciprocidad) y la señal.",
+          "criterio": "8 de 10 bien clasificados y explicados.",
+          "si_no_paso": "Trabaja solo autoridad y urgencia con 5 mensajes nuevos en S20."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "nombre": "Bloque 4",
+      "desde": 20,
+      "hasta": 25,
+      "al_cerrar": "Al cerrar este bloque controlas equipos con políticas de grupo, clasificas alertas y ya enviaste 10 postulaciones.",
+      "metas": [
+        {
+          "nombre": "Inglés 4: explicar tecnología en voz alta",
+          "tipo": "prioritaria",
+          "objetivo": "Explicar un concepto técnico 3 minutos en inglés, sin guion.",
+          "cada_semana": "5 min diarios de repetición con la voz del episodio; una explicación grabada; 3 episodios con preguntas.",
+          "recursos": "6 Minute English con transcripción; dictado por voz de tu celular para revisar pronunciación.",
+          "prueba": "Graba “How DNS works” 3 minutos. Después escucha un episodio nuevo y responde 5 preguntas.",
+          "criterio": "3:00 min, el dictado reconoce 80 % de las palabras técnicas y 4 de 5 respuestas correctas.",
+          "si_no_paso": "Explica con un dibujo en la mano y 5 palabras clave. Repite en el puente S26."
+        },
+        {
+          "nombre": "Empleo 2: fundamentos SOC y primeras postulaciones",
+          "tipo": "prioritaria",
+          "objetivo": "Clasificar alertas básicas y enviar 10 postulaciones a NOC, soporte o mesa de ayuda.",
+          "cada_semana": "3 turnos de estudio, 2 postulaciones y un registro de cada una en tu hoja Tareas.",
+          "recursos": "Ruta Analista Junior en Ciberseguridad de Cisco, 120 h en español; salas “Windows Logging for SOC” e “Intro to Logs” de TryHackMe; curso gratuito SY0-701 de Professor Messer.",
+          "prueba": "40 preguntas mezcladas sin notas. Luego clasifica 10 alertas como reales o falsas y justifica cada una.",
+          "criterio": "32 de 40, 8 de 10 alertas y 10 postulaciones enviadas.",
+          "si_no_paso": "Revisa solo los 2 temas con más errores y repite 20 preguntas en S26. No frenes las postulaciones."
+        },
+        {
+          "nombre": "Laboratorio 2: políticas de grupo (GPO)",
+          "tipo": "prioritaria",
+          "objetivo": "Aplicar, verificar y reparar 6 políticas en tu dominio.",
+          "cada_semana": "2 políticas nuevas; verificación con gpresult; una falla provocada y reparada.",
+          "recursos": "Microsoft Learn, secciones de Group Policy.",
+          "prueba": "4 tickets de políticas rotas en 60 minutos. Prepáralos en S24 con instantáneas y ábrelos al azar.",
+          "criterio": "3 de 4 resueltos y explicados con el resultado de gpresult.",
+          "si_no_paso": "Practica solo herencia y filtrado por grupo; son las causas más frecuentes. Repite en S26."
+        },
+        {
+          "nombre": "Leyes 2: mi contrato y mi jornada",
+          "tipo": "mantenimiento",
+          "objetivo": "Leer un contrato o una oferta laboral y detectar qué falta o qué no cuadra.",
+          "cada_semana": "30 min con un documento real tuyo.",
+          "recursos": "Código Sustantivo del Trabajo y Ley 2101 de 2021; búscalos en el gestor normativo de Función Pública.",
+          "prueba": "Toma una oferta real y marca 10 puntos: tipo de contrato, salario, jornada, turnos, recargos, periodo de prueba, funciones, lugar, beneficios y confidencialidad.",
+          "criterio": "9 de 10 puntos ubicados o señalados como faltantes, y 2 preguntas listas para la entrevista.",
+          "si_no_paso": "Repite con otra oferta en S27, usando la lista de 10 como plantilla.",
+          "notas": [
+            "La jornada máxima es de 42 h semanales desde el 15 de julio de 2026, con excepciones como cargos de dirección. Esto orienta; no reemplaza a un abogado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "nombre": "Bloque 5",
+      "desde": 27,
+      "hasta": 32,
+      "al_cerrar": "Al cerrar este bloque tienes una red segmentada con VPN, detectas ataques simulados en un SIEM y explicas seguridad a cualquiera.",
+      "metas": [
+        {
+          "nombre": "Laboratorio 3: VPN y segmentación",
+          "tipo": "prioritaria",
+          "objetivo": "Separar servidores, clientes e invitados, y entrar por VPN solo a lo permitido.",
+          "cada_semana": "2 turnos de noche y 2 h el sábado; una tabla de “quién puede llegar a qué” actualizada.",
+          "recursos": "OPNsense, WireGuard y Wireshark.",
+          "prueba": "Un equipo remoto abre la carpeta del servidor por VPN y no llega a invitados. Muestra en una captura que el tráfico va cifrado.",
+          "criterio": "6 de 6 rutas se comportan como dice tu tabla y resuelves 2 de 3 fallas en 45 minutos.",
+          "si_no_paso": "Deja 2 redes en vez de 3 y repite en S35. No pases a abrir puertos en tu router real.",
+          "notas": [
+            "Plan B con 8 GB de RAM: WireGuard entre 2 equipos Ubuntu, sin OPNsense."
+          ]
+        },
+        {
+          "nombre": "Empleo 3: detectar en un SIEM",
+          "tipo": "prioritaria",
+          "objetivo": "Recibir eventos de 2 equipos, detectar 3 comportamientos sospechosos y reportarlos.",
+          "cada_semana": "3 turnos; un evento provocado en tu laboratorio; un reporte de media página.",
+          "recursos": "Wazuh, que pide 4 vCPU, 8 GB de RAM y 120 GB de disco para 1 a 25 equipos.",
+          "prueba": "En 60 minutos detecta y reporta 3 eventos: inicios fallidos repetidos, usuario nuevo en Administradores y servicio nuevo.",
+          "criterio": "3 de 3 detectados; cada reporte dice qué pasó, cuándo, qué equipo, qué tan grave es y qué recomiendas.",
+          "si_no_paso": "Quédate con inicios fallidos hasta explicarlo sin notas. Agrega un evento por semana hasta S36.",
+          "notas": [
+            "Plan B con 8 GB de RAM: sala gratuita “Intro to SIEM” de TryHackMe y registros de Windows en el visor de eventos."
+          ]
+        },
+        {
+          "nombre": "Comunicación 1: público general",
+          "tipo": "prioritaria",
+          "objetivo": "Explicar un tema de seguridad en 3 minutos a alguien que no es técnico, y que recuerde qué hacer.",
+          "cada_semana": "Una explicación grabada y una persona real que te la repita con sus palabras.",
+          "recursos": "Google Technical Writing y la grabadora de tu celular.",
+          "prueba": "Explica qué es el phishing a 3 personas no técnicas, por separado. Pídeles que te lo repitan.",
+          "criterio": "3 de 3 repiten la idea central y 2 de 3 dicen la acción correcta. Cero siglas sin explicar.",
+          "si_no_paso": "Usa una sola analogía y una sola acción. Baja a 90 segundos y repite en S34."
+        },
+        {
+          "nombre": "Inglés 5: solo audio",
+          "tipo": "mantenimiento",
+          "objetivo": "No perder lo ganado mientras otras metas ocupan las noches.",
+          "cada_semana": "5 episodios en trayecto, 10 min diarios de Anki y una nota de voz de 1 minuto sobre tu laboratorio.",
+          "recursos": "6 Minute English.",
+          "prueba": "3 minutos contando qué hiciste en el laboratorio esta semana.",
+          "criterio": "Igual o mejor que tu grabación de S25: mismas palabras técnicas, menos pausas.",
+          "si_no_paso": "Cambia 2 trayectos de tema libre por inglés durante el bloque 6."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "nombre": "Bloque 6",
+      "desde": 33,
+      "hasta": 38,
+      "al_cerrar": "Al cerrar este bloque evaluaste y corregiste tu propia red, enviaste 30 postulaciones y presentas un riesgo a un jefe en 3 minutos.",
+      "metas": [
+        {
+          "nombre": "Laboratorio 4: pruebas de seguridad en mi red",
+          "tipo": "prioritaria",
+          "objetivo": "Encontrar 5 debilidades en equipos propios, corregirlas y comprobar que quedaron cerradas.",
+          "cada_semana": "Un tipo de equipo por semana: inventario, router, Windows, Linux. Todo con evidencia de antes y después.",
+          "recursos": "Nmap, Lynis para Linux y las líneas base de seguridad de Microsoft.",
+          "prueba": "Informe de 2 páginas con 5 hallazgos: riesgo, evidencia, corrección y resultado de la segunda verificación.",
+          "criterio": "4 de 5 hallazgos cerrados y ningún dato sensible en el informe.",
+          "si_no_paso": "Entrega 3 hallazgos del router, que suelen ser los de mayor impacto. Completa en S39.",
+          "notas": [
+            "Límite legal: solo equipos tuyos, con permiso escrito de quien paga o comparte la red. No pruebes la red del trabajo, la del vecino ni los equipos del proveedor de internet.",
+            "Regla para el informe: escribe “Router-casa” o “PC-1”. Nunca IP, MAC, nombre de la red wifi, usuarios ni contraseñas."
+          ]
+        },
+        {
+          "nombre": "Empleo 4: portafolio y 30 postulaciones",
+          "tipo": "prioritaria",
+          "objetivo": "Conseguir al menos 3 respuestas para NOC, SOC, soporte o mesa de ayuda.",
+          "cada_semana": "5 postulaciones adaptadas, un informe del laboratorio pasado a limpio y un mensaje a alguien del sector.",
+          "recursos": "Agencia Pública de Empleo del SENA, LinkedIn y GitHub para el portafolio.",
+          "prueba": "Dos personas revisan tu portafolio 5 minutos y dicen qué sabes hacer. Cuenta tus postulaciones y respuestas.",
+          "criterio": "4 informes publicados sin datos sensibles, 30 postulaciones y 3 respuestas.",
+          "si_no_paso": "Con menos de 3 respuestas, cambia la hoja de vida, no el volumen. Prueba 2 versiones con 10 envíos cada una en el bloque 7."
+        },
+        {
+          "nombre": "Comunicación 2: ejecutivos",
+          "tipo": "prioritaria",
+          "objetivo": "Lograr una decisión en 3 minutos: qué recomiendas, qué riesgo evita, cuánto cuesta y qué necesitas.",
+          "cada_semana": "Convierte un tema técnico en una página y ensáyalo con cronómetro.",
+          "recursos": "Tus informes del laboratorio y Google Technical Writing.",
+          "prueba": "Presenta el informe del Laboratorio 4 en 3 minutos a alguien que haga de jefe. Responde 3 preguntas.",
+          "criterio": "La persona dice qué decisión le pediste y por qué. La petición aparece en los primeros 30 segundos.",
+          "si_no_paso": "Escribe solo 4 frases: decisión, riesgo, costo, fecha. Repite en S40.",
+          "notas": [
+            "Ejemplo: “Pido 2 horas y 0 pesos para separar la red de invitados. Hoy una visita con un equipo infectado puede llegar a nuestros archivos.”"
+          ]
+        },
+        {
+          "nombre": "Inglés 6: audio y perfil profesional",
+          "tipo": "mantenimiento",
+          "objetivo": "Mantener el oído y tener tu perfil en inglés.",
+          "cada_semana": "5 episodios, Anki diario y 2 frases nuevas de tu perfil.",
+          "recursos": "6 Minute English.",
+          "prueba": "Preséntate 60 segundos en inglés sin leer.",
+          "criterio": "Nombre, experiencia, 2 proyectos y qué buscas, sin pausas de más de 3 segundos.",
+          "si_no_paso": "Deja 4 frases fijas y dilas una vez al día en el trayecto."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "nombre": "Bloque 7",
+      "desde": 40,
+      "hasta": 45,
+      "al_cerrar": "Al cerrar este bloque pasas una entrevista técnica en dos idiomas y calculas un sistema solar pequeño sin copiar una plantilla.",
+      "metas": [
+        {
+          "nombre": "Inglés 7: entrevista técnica",
+          "tipo": "prioritaria",
+          "objetivo": "Sostener una entrevista de 20 minutos en inglés para un cargo de entrada.",
+          "cada_semana": "5 preguntas nuevas, una historia de trabajo (situación, tarea, acción, resultado) y una grabación.",
+          "recursos": "6 Minute English y tu banco de preguntas del bloque.",
+          "prueba": "Simulacro de 20 minutos con otra persona o con un asistente de voz: 10 preguntas al azar.",
+          "criterio": "8 de 10 respuestas de 30 a 90 segundos, comprensibles sin repetir, y 2 preguntas tuyas al final.",
+          "si_no_paso": "Prepara solo 5 preguntas fijas y una historia. Repite en S47."
+        },
+        {
+          "nombre": "Empleo 5: simulacros de entrevista en español",
+          "tipo": "prioritaria",
+          "objetivo": "Resolver casos de NOC y SOC en voz alta, mostrando el orden de tu razonamiento.",
+          "cada_semana": "10 preguntas respondidas de memoria, un caso hablado y 3 postulaciones.",
+          "recursos": "Tus propios tickets y reportes; ofertas reales para sacar preguntas.",
+          "prueba": "Entrevista de 45 minutos con alguien del sector o de TI: 10 preguntas y 2 casos.",
+          "criterio": "8 de 10 preguntas correctas. En los casos preguntas antes de concluir y dices cuándo escalarías.",
+          "si_no_paso": "Elige los 3 temas más débiles, 20 min cada uno, y repite en S47. Sigue postulando."
+        },
+        {
+          "nombre": "Paneles solares: calcular un sistema pequeño",
+          "tipo": "prioritaria",
+          "objetivo": "Dimensionar panel, batería, controlador, cable y fusible para una carga de baja tensión.",
+          "cada_semana": "Un cálculo con datos reales de tu ciudad y un dibujo del circuito.",
+          "recursos": "Global Solar Atlas y PVGIS para radiación; cursos de energía solar del SENA.",
+          "prueba": "En 45 minutos y con una carga nueva, calcula los 5 componentes y explica cada decisión.",
+          "criterio": "4 de 5 componentes correctos y diagrama con fusible y polaridad.",
+          "si_no_paso": "Domina primero W, Wh, V y A con 10 aparatos de tu casa. Repite en S47.",
+          "notas": [
+            "Ejemplo: una cámara de 2 W encendida 24 h gasta 48 Wh al día. Con 4 horas solares pico y 70 % de eficiencia necesita un panel de 17 W; compra uno de 20 W. Para 2 días sin sol, con 80 % de batería útil, son 120 Wh: 12 V y 10 Ah.",
+            "Seguridad: trabaja solo a 12 V y con fusible. Todo lo que toque 110 V o la red pública lo hace un electricista matriculado, según el RETIE y la Resolución CREG 174 de 2021. El RETIE cambió en junio de 2026; revisa el texto vigente. Usa batería con circuito de protección y su cargador correcto; no la dejes encerrada al sol directo."
+          ]
+        },
+        {
+          "nombre": "Liderazgo 1: liderar sin tener el cargo",
+          "tipo": "mantenimiento",
+          "objetivo": "Mejorar algo pequeño en tu trabajo actual con 2 o 3 compañeros.",
+          "cada_semana": "Una conversación o reunión con propósito y un audio en el trayecto.",
+          "recursos": "Guías de re:Work de Google y el pódcast Manager Tools (en inglés).",
+          "prueba": "Muestra una mejora terminada: problema, quiénes ayudaron, qué cambió y qué número lo prueba.",
+          "criterio": "Un cambio en uso y un compañero que confirme que le sirvió.",
+          "si_no_paso": "Achica la mejora hasta que dependa de ti y de una persona. Continúa en el bloque 8."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "nombre": "Bloque 8",
+      "desde": 46,
+      "hasta": 51,
+      "al_cerrar": "Al cerrar este bloque presentas un incidente completo en inglés y tienes una cámara que funciona 7 días con sol y batería.",
+      "metas": [
+        {
+          "nombre": "Inglés 8: presentar mi portafolio",
+          "tipo": "prioritaria",
+          "objetivo": "Presentar tus laboratorios 5 minutos en inglés y responder preguntas.",
+          "cada_semana": "Un laboratorio explicado con 5 palabras clave, nunca con texto completo.",
+          "recursos": "Tu portafolio, 6 Minute English y EF SET.",
+          "prueba": "5 minutos de presentación y 5 preguntas. Repite el EF SET y compáralo con enero.",
+          "criterio": "5:00 min sin leer, 4 de 5 preguntas respondidas y resultado B1, o un nivel más que en enero.",
+          "si_no_paso": "Presenta un solo laboratorio en 2 minutos. El inglés queda como primera meta de 2028."
+        },
+        {
+          "nombre": "Empleo 6: un incidente de principio a fin",
+          "tipo": "prioritaria",
+          "objetivo": "Detectar, investigar, contener y reportar un incidente simulado en tu laboratorio.",
+          "cada_semana": "Una fase del incidente y 3 postulaciones.",
+          "recursos": "Wazuh, Windows Server en una evaluación nueva y tu guía del bloque 3.",
+          "prueba": "Informe de 2 páginas con línea de tiempo, causa, contención y 3 recomendaciones, más un resumen de 5 líneas para gerencia.",
+          "criterio": "Alguien no técnico entiende el resumen; alguien técnico puede repetir tus pasos.",
+          "si_no_paso": "Entrega solo la línea de tiempo y el resumen. Completa en S52."
+        },
+        {
+          "nombre": "Cámara de bajo consumo con panel solar",
+          "tipo": "prioritaria",
+          "objetivo": "Armar una cámara que duerme, despierta con movimiento, guarda la foto y vive de un panel pequeño.",
+          "cada_semana": "Un paso de armado y una medición de consumo anotada.",
+          "recursos": "Tutorial de cámara con sensor de movimiento y proyecto solar documentado. Los componentes sí cuestan; el módulo ESP32-CAM ronda los 10 USD.",
+          "prueba": "7 días seguidos en funcionamiento sin tocarla, con registro de fotos y voltaje diario.",
+          "criterio": "7 de 7 días encendida, detecta 8 de 10 movimientos de prueba y el voltaje final no baja del inicial.",
+          "si_no_paso": "Mide el consumo dormida. Si pasa de 5 mA, el problema está ahí. Repite con un panel mayor en enero.",
+          "notas": [
+            "Cálculo de partida: un proyecto midió 2,8 mA dormida y unos 200 mA al transmitir. Con 20 eventos de 15 s son 84 mAh al día; una batería de 2.500 mAh dura unos 24 días sin sol. Compruébalo con tu medidor.",
+            "Privacidad: apunta solo a tu espacio, avisa que hay cámara, déjala en la red de invitados y no la expongas a internet."
+          ]
+        },
+        {
+          "nombre": "Liderazgo 2: decidir y priorizar",
+          "tipo": "mantenimiento",
+          "objetivo": "Tomar mejores decisiones dejando por escrito qué esperabas y qué pasó.",
+          "cada_semana": "Una decisión anotada con opciones, razón y resultado esperado.",
+          "recursos": "Re:Work de Google y tu cuaderno.",
+          "prueba": "Revisa 5 decisiones y explica cuál repetirías, cuál no y qué señal ignoraste.",
+          "criterio": "5 de 5 con resultado comparado y una regla personal nueva escrita en una frase.",
+          "si_no_paso": "Sigue con una decisión por semana en la revisión dominical de 2028."
+        }
+      ]
+    }
+  ],
+  "puentes": {
+    "nombre": "Proyectos futuros: se trabaja en las 4 semanas puente",
+    "tipo": "puentes",
+    "objetivo": "Llegar a diciembre con un solo proyecto elegido para 2028 y un plan de una página.",
+    "cada_semana": "Abre tu hoja Ideas, puntúa 5 ideas de 1 a 5 en impacto, costo bajo y ganas, y archiva las demás.",
+    "recursos": "Tu hoja Ideas y Google Technical Writing para redactar el plan.",
+    "prueba": "En S52, explica en 2 minutos el proyecto 2028: problema, para quién, primer resultado en 6 semanas y costo máximo.",
+    "criterio": "Una persona que no conoce el tema puede repetirte el problema y el primer resultado.",
+    "si_no_paso": "El proyecto está muy grande. Recórtalo hasta que el primer resultado quepa en un fin de semana."
+  },
+  "revision_dominical": [
+    "Escribí 3 cosas que aprendí esta semana, sin abrir notas.",
+    "Expliqué una en voz alta con un ejemplo de mi casa o mi trabajo.",
+    "Comparé con mis notas y marqué lo que olvidé.",
+    "Creé tarjetas de lo que olvidé; las repaso a 1, 7 y 30 días.",
+    "Leí las 4 casillas de la semana siguiente y puse cada una en una noche.",
+    "Descargué el audio de los 5 trayectos.",
+    "Revisé gastos, tareas e ideas. En el chat basta con pedir “mi resumen”.",
+    "Escribí mi plan “si… entonces…” para el obstáculo más probable.",
+    "En semana 6 del bloque: anoté el resultado de cada prueba y la fecha del segundo intento."
+  ]
+}

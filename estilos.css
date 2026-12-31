@@ -1,0 +1,138 @@
+/* Colores: cambia aquí si quieres otro aspecto */
+:root {
+  --fondo: #f3f5f7;
+  --panel: #ffffff;
+  --tinta: #17212b;
+  --suave: #52606d;
+  --linea: #d3dae1;
+  --azul: #1c57b0;
+  --verde: #1b8a4e;
+  --amarillo: #d28a00;
+  --rojo: #c2362b;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #10161c;
+    --panel: #19222b;
+    --tinta: #e6ebf0;
+    --suave: #a3b0bd;
+    --linea: #34414e;
+    --azul: #86b4ff;
+    --verde: #41c37e;
+    --amarillo: #f0b13c;
+    --rojo: #f07a6f;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.cabecera, main { max-width: 820px; margin: 0 auto; padding: 0 16px; }
+.cabecera { padding-top: 28px; }
+main { padding-bottom: 64px; }
+section { margin-top: 40px; }
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 6px; text-wrap: balance; }
+h2 { font-size: 1.3rem; line-height: 1.25; margin: 0 0 8px; }
+h3 { font-size: 1.05rem; margin: 0; }
+p { margin: 0 0 12px; max-width: 68ch; }
+.cabecera p, #fechas, .conteo, .leyenda { color: var(--suave); }
+
+button, .boton {
+  font: inherit;
+  color: var(--azul);
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  min-height: 44px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+button:hover, .boton:hover { border-color: var(--azul); }
+button:disabled { opacity: .4; cursor: default; }
+:focus-visible, .boton:focus-within { outline: 3px solid var(--azul); outline-offset: 2px; }
+
+/* El año como un panel de conexiones: un puerto por semana */
+.mapa { display: grid; gap: 14px; }
+.trimestre { display: grid; grid-template-columns: 6fr 7fr; gap: 14px; }
+.grupo p { margin: 0 0 4px; font-size: .85rem; color: var(--suave); }
+.puertos { display: grid; gap: 5px; grid-template-columns: repeat(6, 1fr); }
+.grupo.con-puente .puertos { grid-template-columns: repeat(7, 1fr); }
+.puerto {
+  padding: 6px 0 5px;
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  font-size: .9rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--tinta);
+}
+.puerto.puente { border-style: dashed; }
+.puerto.hoy { border: 2px solid var(--azul); }
+.puerto[aria-pressed="true"] { background: var(--tinta); color: var(--panel); }
+.luz { display: inline-block; width: 16px; height: 5px; border-radius: 3px; background: var(--linea); }
+.luz.verde { background: var(--verde); }
+.luz.amarilla { background: var(--amarillo); }
+.luz.roja { background: var(--rojo); }
+.luz.curso { background: var(--azul); }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .85rem; margin-top: 12px; }
+.leyenda .luz { margin-right: 6px; vertical-align: middle; }
+
+.semana {
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 12px;
+  padding: 18px 16px;
+}
+.semana-barra { display: grid; grid-template-columns: 48px 1fr 48px; gap: 12px; align-items: center; text-align: center; }
+.semana-barra button { padding: 0; }
+.semana-barra h2, .semana-barra p { margin: 0; max-width: none; }
+.nota { margin: 14px 0 0; font-weight: 600; }
+
+.casillas { list-style: none; margin: 14px 0; padding: 0; }
+.casillas label { display: grid; grid-template-columns: 24px 1fr; gap: 12px; padding: 11px 0; cursor: pointer; }
+.casillas li + li { border-top: 1px solid var(--linea); }
+.casillas input { width: 22px; height: 22px; margin: 2px 0 0; accent-color: var(--verde); }
+.casillas input:checked + span { color: var(--suave); }
+
+details { border-top: 1px solid var(--linea); }
+details:last-child { border-bottom: 1px solid var(--linea); }
+summary { cursor: pointer; padding: 13px 0; }
+summary h3 { display: inline; }
+summary small { color: var(--suave); margin-left: 8px; }
+dl { margin: 0 0 18px; display: grid; grid-template-columns: 9.5rem 1fr; gap: 8px 16px; }
+dt { font-weight: 600; }
+dd { margin: 0; max-width: 62ch; }
+
+.campos { display: grid; gap: 16px; margin-top: 18px; }
+.campos label { display: grid; gap: 6px; }
+.numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: end; }
+textarea, input[type="number"] {
+  font: inherit;
+  color: inherit;
+  background: var(--panel);
+  border: 1px solid var(--linea);
+  border-radius: 8px;
+  padding: 10px;
+  width: 100%;
+}
+.botones { display: flex; flex-wrap: wrap; gap: 12px; }
+.boton input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.aviso { background: var(--panel); border: 2px solid var(--rojo); border-radius: 8px; padding: 14px 16px; margin-top: 20px; white-space: pre-line; }
+
+@media (max-width: 640px) {
+  .trimestre { grid-template-columns: 1fr; gap: 10px; }
+  .puertos, .grupo.con-puente .puertos { grid-template-columns: repeat(7, 1fr); }
+  dl { grid-template-columns: 1fr; gap: 2px; }
+  dd { margin-bottom: 10px; }
+  .numeros { grid-template-columns: 1fr; }
+}
+@media print {
+  .mapa, .leyenda, .semana-barra button, .botones, #t-copia, #t-copia ~ p { display: none; }
+  body { background: #fff; color: #000; }
+}
