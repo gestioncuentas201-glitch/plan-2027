@@ -3,22 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030708">
   <!-- Pide a los buscadores que no muestren esta página. No la hace privada. -->
   <meta name="robots" content="noindex">
   <title>Instructivo de cumplimiento 2027</title>
-  <link rel="stylesheet" href="estilos.css">
+  <!-- El "?v=2" obliga al navegador a descargar el diseño nuevo -->
+  <link rel="stylesheet" href="estilos.css?v=2">
 </head>
 <body>
   <!-- No necesitas editar este archivo. Todo el contenido vive en data.json -->
-  <header class="cabecera">
-    <h1 id="titulo">Instructivo de cumplimiento 2027</h1>
-    <p id="resumen-anual" aria-live="polite"></p>
+  <nav class="barra" aria-label="Secciones">
+    <a class="marca" href="#portada">
+      <svg viewBox="0 0 40 44" aria-hidden="true">
+        <path d="M20 2 37 12v20L20 42 3 32V12z"/><path class="pulso-marca" d="M9 24h6l3-9 5 15 3-6h5"/>
+      </svg>
+      <span>Plan 2027</span>
+    </a>
+    <div class="enlaces">
+      <a href="#ano">El año</a>
+      <a href="#semana">Semana</a>
+      <a href="#metas-bloque">Metas</a>
+      <a href="#revision-dominical">Revisión</a>
+      <a href="#copia">Copia</a>
+    </div>
+    <button type="button" id="ir-hoy" class="boton-luz">Ir a hoy</button>
+  </nav>
+
+  <p id="aviso" class="aviso" role="alert" hidden></p>
+
+  <header class="portada" id="portada">
+    <div class="portada-texto">
+      <h1 id="titulo">Instructivo de cumplimiento 2027</h1>
+      <p id="resumen-anual" aria-live="polite"></p>
+      <ul class="estado" id="estado"></ul>
+      <a class="boton-luz grande" href="#semana">Marcar mi semana</a>
+    </div>
+    <figure class="grafica">
+      <div id="grafica"></div>
+      <figcaption>
+        <span><i class="muestra linea"></i>Minutos de running por semana</span>
+        <span><i class="muestra columna"></i>Casillas marcadas</span>
+      </figcaption>
+    </figure>
   </header>
 
   <main>
-    <p id="aviso" class="aviso" role="alert" hidden></p>
-
-    <section aria-labelledby="t-mapa">
+    <section id="ano" aria-labelledby="t-mapa">
       <h2 id="t-mapa">El año</h2>
       <div id="mapa" class="mapa"></div>
       <p class="leyenda">
@@ -29,62 +59,79 @@
       </p>
     </section>
 
-    <section aria-labelledby="t-semana" class="semana">
-      <div class="semana-barra">
-        <button type="button" id="anterior" aria-label="Semana anterior">←</button>
-        <div>
-          <h2 id="t-semana"></h2>
-          <p id="fechas"></p>
+    <section id="semana" aria-labelledby="t-semana" class="panel semana">
+      <div class="semana-lado">
+        <div class="medidor">
+          <svg viewBox="0 0 120 132" aria-hidden="true">
+            <path class="medidor-fondo" d="M60 6 112 36v60L60 126 8 96V36z"/>
+            <path class="medidor-valor" id="medidor" pathLength="100" d="M60 6 112 36v60L60 126 8 96V36z"/>
+          </svg>
+          <strong id="porcentaje"></strong>
         </div>
-        <button type="button" id="siguiente" aria-label="Semana siguiente">→</button>
+        <p id="conteo" aria-live="polite"></p>
       </div>
-      <p id="nota" class="nota" hidden></p>
-      <ul id="tareas" class="casillas"></ul>
-      <p id="conteo" class="conteo" aria-live="polite"></p>
+      <div class="semana-centro">
+        <div class="semana-barra">
+          <div>
+            <h2 id="t-semana"></h2>
+            <p id="fechas"></p>
+          </div>
+          <div class="flechas">
+            <button type="button" id="anterior" aria-label="Semana anterior">‹</button>
+            <button type="button" id="siguiente" aria-label="Semana siguiente">›</button>
+          </div>
+        </div>
+        <p id="nota" class="nota" hidden></p>
+        <ul id="tareas" class="casillas"></ul>
+      </div>
     </section>
 
-    <section aria-labelledby="t-bloque">
+    <section id="metas-bloque" aria-labelledby="t-bloque">
       <h2 id="t-bloque"></h2>
       <p id="al-cerrar"></p>
-      <div id="metas"></div>
+      <div id="metas" class="tarjetas"></div>
     </section>
 
-    <section aria-labelledby="t-revision">
+    <section id="revision-dominical" aria-labelledby="t-revision">
       <h2 id="t-revision">Revisión dominical</h2>
       <p>Toma 25 minutos. Se guarda sola, una por semana.</p>
-      <ul id="revision" class="casillas"></ul>
-      <div class="campos">
-        <label>Tres cosas que recuerdo sin mirar notas
-          <textarea data-campo="recuerdo" rows="3"></textarea></label>
-        <label>El error que más se repitió y su causa
-          <textarea data-campo="error" rows="2"></textarea></label>
-        <label>Lo que recorto o cambio la próxima semana
-          <textarea data-campo="cambio" rows="2"></textarea></label>
-        <label>Mi plan: si pasa esto, entonces hago esto
-          <textarea data-campo="plan" rows="2"></textarea></label>
-        <div class="numeros">
-          <label>Turnos de noche (de 8)
-            <input data-campo="turnos" type="number" min="0" max="8" inputmode="numeric"></label>
-          <label>Trayectos con inglés (de 7)
-            <input data-campo="trayectos" type="number" min="0" max="10" inputmode="numeric"></label>
-          <label>Noches de 7 h o más
-            <input data-campo="noches" type="number" min="0" max="7" inputmode="numeric"></label>
+      <div class="revision">
+        <ul id="revision" class="casillas panel"></ul>
+        <div class="campos panel">
+          <label>Tres cosas que recuerdo sin mirar notas
+            <textarea data-campo="recuerdo" rows="3"></textarea></label>
+          <label>El error que más se repitió y su causa
+            <textarea data-campo="error" rows="2"></textarea></label>
+          <label>Lo que recorto o cambio la próxima semana
+            <textarea data-campo="cambio" rows="2"></textarea></label>
+          <label>Mi plan: si pasa esto, entonces hago esto
+            <textarea data-campo="plan" rows="2"></textarea></label>
+          <div class="numeros">
+            <label>Turnos de noche (de 8)
+              <input data-campo="turnos" type="number" min="0" max="8" inputmode="numeric"></label>
+            <label>Trayectos con inglés (de 7)
+              <input data-campo="trayectos" type="number" min="0" max="10" inputmode="numeric"></label>
+            <label>Noches de 7 h o más
+              <input data-campo="noches" type="number" min="0" max="7" inputmode="numeric"></label>
+          </div>
         </div>
       </div>
     </section>
 
-    <section aria-labelledby="t-copia">
-      <h2 id="t-copia">Copia de seguridad</h2>
-      <p>Tu avance se guarda solo en este navegador. Descarga una copia cada mes o antes de cambiar de celular.</p>
+    <section id="copia" aria-labelledby="t-copia" class="panel copia">
+      <div>
+        <h2 id="t-copia">Copia de seguridad</h2>
+        <p>Tu avance se guarda solo en este navegador. Descarga una copia cada mes o antes de cambiar de celular.</p>
+        <p id="estado-copia" aria-live="polite"></p>
+      </div>
       <div class="botones">
-        <button type="button" id="descargar">Descargar mi avance</button>
+        <button type="button" id="descargar" class="boton-luz">Descargar mi avance</button>
         <label class="boton">Cargar una copia
           <input type="file" id="cargar" accept="application/json,.json"></label>
       </div>
-      <p id="estado-copia" aria-live="polite"></p>
     </section>
   </main>
 
-  <script src="app.js"></script>
+  <script src="app.js?v=2"></script>
 </body>
 </html>
